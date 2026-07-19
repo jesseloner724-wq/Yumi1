@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Yumi Nail Salon - Premium Nail Care & Beauty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#A2886A', // Muted Gold/Bronze
+                        secondary: '#E0DCD7', // Light Beige/Cream
+                        dark: '#2C3E50', // Dark Blue/Charcoal
+                        text: '#4A4A4A', // Dark Gray
+                        'light-text': '#7F8C8D' // Medium Gray
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-text">
+    <!-- Header -->
+    <header class="bg-white shadow-sm py-4">
+        <div class="container mx-auto flex justify-between items-center px-4">
+            <a href="#" class="text-2xl font-serif font-bold text-dark">Yumi Nail Salon</a>
+            <a href="#booking" class="bg-primary text-white px-6 py-2 rounded-full text-sm font-semibold hover:bg-opacity-90 transition-colors">Book Now</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative bg-secondary py-16 md:py-24 text-center overflow-hidden">
+            <div class="absolute inset-0 bg-cover bg-center opacity-30" style="background-image: url('https://images.unsplash.com/photo-1597148560393-94285b745423?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');"></div>
+            <div class="relative z-10 container mx-auto px-4">
+                <h1 class="text-4xl md:text-6xl font-serif font-bold text-dark leading-tight mb-4">Elevate Your Style, One Nail At A Time.</h1>
+                <p class="text-lg md:text-xl text-text max-w-2xl mx-auto mb-8">Experience luxury nail care and exquisite designs at Yumi Nail Salon. Where beauty meets precision.</p>
+                <a href="#booking" class="bg-primary text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-opacity-90 transition-colors shadow-lg">Book Your Appointment</a>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-16 md:py-24 bg-white">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-dark mb-4">Our Signature Services</h2>
+                <p class="text-lg text-light-text max-w-3xl mx-auto mb-12">Discover a world of pampering with our comprehensive range of nail treatments, designed to leave you feeling refreshed and beautiful.</p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Service Card 1 -->
+                    <div class="bg-secondary p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <h3 class="text-2xl font-serif font-semibold text-dark mb-3">Classic Manicure</h3>
+                        <p class="text-text mb-4">Nail shaping, cuticle care, relaxing hand massage, and your choice of polish.</p>
+                        <span class="text-primary text-xl font-bold">From $35</span>
+                    </div>
+                    <!-- Service Card 2 -->
+                    <div class="bg-secondary p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <h3 class="text-2xl font-serif font-semibold text-dark mb-3">Luxury Pedicure</h3>
+                        <p class="text-text mb-4">Soothing foot soak, exfoliation, callus removal, extended massage, and perfect polish.</p>
+                        <span class="text-primary text-xl font-bold">From $60</span>
+                    </div>
+                    <!-- Service Card 3 -->
+                    <div class="bg-secondary p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <h3 class="text-2xl font-serif font-semibold text-dark mb-3">Gel Extensions</h3>
+                        <p class="text-text mb-4">Durable and beautiful gel extensions for added length and strength.</p>
+                        <span class="text-primary text-xl font-bold">From $75</span>
+                    </div>
+                    <!-- Service Card 4 -->
+                    <div class="bg-secondary p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <h3 class="text-2xl font-serif font-semibold text-dark mb-3">Acrylic Overlays</h3>
+                        <p class="text-text mb-4">Strong, long-lasting acrylic application for a flawless finish.</p>
+                        <span class="text-primary text-xl font-bold">From $70</span>
+                    </div>
+                    <!-- Service Card 5 -->
+                    <div class="bg-secondary p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <h3 class="text-2xl font-serif font-semibold text-dark mb-3">Nail Art & Design</h3>
+                        <p class="text-text mb-4">Custom hand-painted designs, glitter, gems, and intricate patterns.</p>
+                        <span class="text-primary text-xl font-bold">Starting at $10</span>
+                    </div>
+                    <!-- Service Card 6 -->
+                    <div class="bg-secondary p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                        <h3 class="text-2xl font-serif font-semibold text-dark mb-3">Paraffin Treatment</h3>
+                        <p class="text-text mb-4">Deeply moisturizing treatment for soft, supple hands and feet.</p>
+                        <span class="text-primary text-xl font-bold">From $20</span>
+                    </div>
+                </div>
+                <a href="#booking" class="mt-12 inline-block bg-dark text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-opacity-90 transition-colors shadow-lg">View All Services & Book</a>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="py-16 md:py-24 bg-secondary">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-dark mb-4">Our Beautiful Creations</h2>
+                <p class="text-lg text-light-text max-w-3xl mx-auto mb-12">A glimpse into the artistry and precision we bring to every set of nails.</p>
+
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <img src="https://images.unsplash.com/photo-1582234329622-8ad674d6409d?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Elegant Nail Art" class="w-full h-48 object-cover rounded-lg shadow-md">
+                    <img src="https://images.unsplash.com/photo-1519302604677-44c1737e3d1d?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Manicure with delicate design" class="w-full h-48 object-cover rounded-lg shadow-md">
+                    <img src="https://images.unsplash.com/photo-1582234329622-8ad674d6409d?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Stylish Gel Nails" class="w-full h-48 object-cover rounded-lg shadow-md">
+                    <img src="https://images.unsplash.com/photo-1519302604677-44c1737e3d1d?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Acrylic nail extensions" class="w-full h-48 object-cover rounded-lg shadow-md">
+                    <img src="https://images.unsplash.com/photo-1582234329622-8ad674d6409d?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Creative nail art design" class="w-full h-48 object-cover rounded-lg shadow-md">
+                    <img src="https://images.unsplash.com/photo-1519302604677-44c1737e3d1d?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Perfectly polished nails" class="w-full h-48 object-cover rounded-lg shadow-md">
+                </div>
+                <a href="#" class="mt-12 inline-block bg-primary text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-opacity-90 transition-colors shadow-lg">View More Designs</a>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="py-16 md:py-24 bg-white">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-dark mb-4">What Our Clients Say</h2>
+                <p class="text-lg text-light-text max-w-3xl mx-auto mb-12">Hear from our happy customers about their Yumi Nail Salon experience.</p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Testimonial Card 1 -->
+                    <div class="bg-secondary p-8 rounded-lg shadow-md">
+                        <p class="text-text italic mb-4">"Yumi Nail Salon is my go-to for perfect nails every time! The staff are so friendly and talented. Highly recommend!"</p>
+                        <p class="font-semibold text-dark">- Sarah J.</p>
+                    </div>
+                    <!-- Testimonial Card 2 -->
+                    <div class="bg-secondary p-8 rounded-lg shadow-md">
+                        <p class="text-text italic mb-4">"The best pedicure I've ever had. So relaxing and my feet felt amazing. The salon is beautiful and very clean."</p>
+                        <p class="font-semibold text-dark">- Emily R.</p>
+                    </div>
+                    <!-- Testimonial Card 3 -->
+                    <div class="bg-secondary p-8 rounded-lg shadow-md">
+                        <p class="text-text italic mb-4">"I always get compliments on my nails after visiting Yumi. Their nail art is incredible and lasts forever!"</p>
+                        <p class="font-semibold text-dark">- Jessica L.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="py-16 md:py-24 bg-dark text-white">
+            <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="text-center md:text-left">
+                    <h2 class="text-3xl md:text-4xl font-serif font-bold mb-4">About Yumi Nail Salon</h2>
+                    <p class="text-lg text-secondary mb-6">At Yumi Nail Salon, we believe that beautiful nails are a form of self-expression and self-care. Founded with a passion for perfection and a commitment to hygiene, we offer a serene and luxurious environment where you can unwind and indulge.</p>
+                    <p class="text-lg text-secondary mb-6">Our highly skilled technicians use only premium products and the latest techniques to ensure every service exceeds your expectations. From classic manicures to intricate nail art, we're dedicated to providing an unparalleled experience.</p>
+                    <a href="#contact" class="inline-block bg-primary text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-opacity-90 transition-colors shadow-lg">Meet Our Team</a>
+                </div>
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1596462502278-27ddf62640f8?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Salon interior with nail technician" class="w-full h-96 object-cover rounded-lg shadow-xl">
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-16 md:py-24 bg-white">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-dark mb-4">Get In Touch</h2>
+                <p class="text-lg text-light-text max-w-3xl mx-auto mb-12">Ready for your perfect nail experience? Contact us or book your appointment today!</p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+                    <!-- Contact Info -->
+                    <div class="text-left bg-secondary p-8 rounded-lg shadow-md">
+                        <h3 class="text-2xl font-serif font-semibold text-dark mb-4">Contact Details</h3>
+                        <p class="text-text mb-2"><strong class="text-primary">Address:</strong> 123 Beauty Blvd, Suite 100, Nail City, NC 12345</p>
+                        <p class="text-text mb-2"><strong class="text-primary">Phone:</strong> <a href="tel:+15551234567" class="hover:underline">(555) 123-4567</a></p>
+                        <p class="text-text mb-2"><strong class="text-primary">Email:</strong> <a href="mailto:info@yuminailsalon.com" class="hover:underline">info@yuminailsalon.com</a></p>
+                        <p class="text-text mb-4"><strong class="text-primary">Hours:</strong> Mon-Sat: 10 AM - 7 PM, Sun: Closed</p>
+                        <a href="#booking" class="inline-block bg-primary text-white px-6 py-3 rounded-full text-md font-semibold hover:bg-opacity-90 transition-colors shadow-lg mt-4">Book Online Now</a>
+                    </div>
+
+                    <!-- Map Placeholder -->
+                    <div class="bg-gray-200 h-64 md:h-full rounded-lg shadow-md flex items-center justify-center">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.284705574384!2d-122.4194159846816!3d37.77492947975936!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085808e9f2d1a2f%3A0x7d0a2d5f0b1b1b1b!2sGolden%20Gate%20Bridge!5e0!3m2!1sen!2sus!4v1678901234567!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="rounded-lg"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Call to Action Section -->
+        <section id="booking" class="py-16 md:py-24 bg-secondary text-center">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-dark mb-4">Ready for Your Perfect Nails?</h2>
+                <p class="text-lg text-light-text max-w-3xl mx-auto mb-8">Click the button below to easily book your appointment online. We look forward to welcoming you!</p>
+                <a href="#" class="bg-primary text-white px-10 py-5 rounded-full text-xl font-semibold hover:bg-opacity-90 transition-colors shadow-lg">Book Your Appointment Now!</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-8">
+        <div class="container mx-auto px-4 text-center text-light-text">
+            <p>&copy; 2023 Yumi Nail Salon. All rights reserved.</p>
+            <div class="flex justify-center space-x-4 mt-4">
+                <a href="#" class="hover:text-primary transition-colors" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.812c-3.274 0-4.188 1.542-4.188 4.045v2.955z"/></svg></a>
+                <a href="#" class="hover:text-primary transition-colors" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.204-.012 3.584-.07 4.85-1.48 3.225-1.691 4.771-4.919 4.919-1.266.058-1.644.069-4.85.069-3.204 0-3.584-.012-4.85-.07-3.252-.148-4.771-1.691-4.919-4.919-.058-1.265-.069-1.645-.069-4.849 0-3.204.012-3.584.07-4.85 1.48-3.227 1.691-4.771 4.919-4.919 1.266-.057 1.645-.069 4.85-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.073 4.948.073 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.689-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+                <a href="#" class="hover:text-primary transition-colors" aria-label="Pinterest"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.627 0-12 5.372-12 12 0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.403.042-3.414.217-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.692 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.173 1.764 2.173 2.131 0 3.772-2.27 3.772-5.69 0-2.923-2.027-4.916-5.026-4.916-3.399 0-5.412 2.572-5.412 5.07 0 .95.31 1.64.791 2.093.09.086.101.168.077.265l-.319 1.283c-.035.124-.117.178-.223.123-1.216-.582-1.98-2.357-1.98-3.896 0-3.417 3.48-7.279 8.099-7.279 4.15 0 7.393 2.967 7.393 6.923 0 4.135-2.607 7.462-6.237 7.462-1.213 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.002 2.359-1.492 3.119 1.142.342 2.378.527 3.679.527 6.627 0 12-5.373 12-12s-5.373-12-12-12z"/></svg></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
